@@ -1,4 +1,4 @@
-
+#undef NDEBUG
 #include "traceforge/tsdb.hpp"
 #include <cassert>
 #include <cmath>
